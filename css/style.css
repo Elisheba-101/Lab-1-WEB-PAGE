@@ -1,6 +1,73 @@
-/*portfolio style sheet- Abigiya Tegene*/
-/*Base*/
+/*=====================================
+portfolio style sheet- Abigiya Tegene
+======================================= */
+/* ---------- Colour Palette ---------- 
+   Primary #17324D(Navy)
+   Dark    #24313D(Text)
+   Accent  #167D72(Teal)
+   Light   #F7F9FC(Background)
+*/
+
+/*---------Base---------*/
+
+html {
+    font-size: 16px;
+}
+
 body{
-    background-color: #f4f6f9;
-    font-family: Arial, sans-serif;
+    background-color: #F7F9FC;
+    color: #24313D;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+/*Colours*/
+h1 {
+    color: #1f5fa8;
+}
+
+h2 {
+    color: rgb(23, 50, 77);
+}
+
+h3 {
+    color: hsl(209, 54%, 20%);
+}
+
+mark {
+    background-color: rgba(245, 166, 35, 0.35);
+}
+/*Topography and Units*/
+
+h1{
+    text-align: center;
+    font-weight: 700;
+    font-size: 6vw;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2{
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-size: 1.8rem;
+
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+ 
+a {
+    color: #167D72;
+    text-decoration: none;
+}
+
+blockquote {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+code, pre {
+    font-family: 'Courier New', monospace;
 }
