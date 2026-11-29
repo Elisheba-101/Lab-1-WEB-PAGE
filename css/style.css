@@ -128,3 +128,84 @@ input[type="range"] {
     accent-color: #167D72;
 }
 
+
+/*-----Part A:Attribute Selectors-------*/
+
+/*Style form inputs according to their style*/
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+ border: 2px solid #1f5fa8;
+ font-family: inherit;
+ font-size: 1rem;
+}
+
+/*Style abbrevations that have a tooltip*/
+abbr[title] {
+ cursor: help;
+ text-decoration: underline dotted;
+}
+/*Make every button uppercase*/
+[class*="btn"] {
+ text-transform: uppercase;
+ letter-spacing: 1px;
+}
+
+/* ---------- part b:pseudo-elements ---------- */
+/*External links:Github,linkedIn,YouTube,W3C*/
+a[href^="https"]::after {
+ content: " \2197"; /* leaves this site */
+}
+a[href^="mailto"]::before {
+   content: "\2709 "; 
+}
+a[href^="tel"]::before {
+ content: "\260E ";
+
+}
+a[download]::before {
+ content: "\2193 ";
+}
+/*Decorate section headings*/
+h2::before {
+ content: "// ";
+ color: hsl(37, 91%, 55%); /* accent orange */
+}
+/*Make the line after each h2 bold*/
+h2 + p::first-line {
+ font-weight: 600;
+}
+/*-------partc:Pseudo-classes------*/
+
+/* ---------- Link states ---------- */
+a:link { color: #1f5fa8; } /* not visited yet */
+a:visited { color: #6a3fa0; } /* already visited */
+a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }/*when the mouse moves over a link*/
+a:active { color: #b03a2e; } /* while the mouse button is down */
+
+/*------Button hover------*/
+/*Main buttons*/
+.btn:hover {
+ background-color: #174a84; /* darker blue */
+}
+/*Secondary buttons*/
+.btn-secondary:hover {
+ background-color: #445566;
+}
+
+/*------Position selectors------*/
+/* first step of every ordered list */
+ol li:first-child {
+ font-weight: 600;
+}
+/* striped table rows */
+tbody tr:nth-child(even) {
+ background-color: #eef2f7;
+}
+
+.card:hover {
+    background-color: #e8f6f3;
+}
