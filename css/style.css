@@ -9,7 +9,7 @@ portfolio style sheet- Abigiya Tegene
 */
 /* ---------- Reset ---------- */
 * {
- box-sizing: border-box; 
+    box-sizing: border-box;
 }
 
 /*----------BASE STYLES---------*/
@@ -17,8 +17,8 @@ html {
     font-size: 16px;
 }
 
-body{
-    margin: 0; 
+body {
+    margin: 0;
     background-color: #F7F9FC;
     color: #24313D;
     font-family: 'Poppins', Arial, sans-serif;
@@ -27,12 +27,14 @@ body{
 }
 
 /*-----Headings------*/
-h1,h2,h3 {
+h1,
+h2,
+h3 {
     line-height: 1.2;
     font-weight: 600;
 }
 
-h1{
+h1 {
     color: #17324D;
     text-align: center;
     font-weight: 700;
@@ -40,7 +42,7 @@ h1{
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
 }
 
-h2{
+h2 {
     color: rgb(23, 50, 77);
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -53,9 +55,10 @@ h3 {
     color: hsl(209, 54%, 20%);
     font-size: 1.2rem;
 }
+
 /*-----------TOPOGRAPHY-----------*/
 mark {
-        background-color: rgba(22, 125, 114, 0.25);
+    background-color: rgba(22, 125, 114, 0.25);
 }
 
 blockquote {
@@ -63,19 +66,15 @@ blockquote {
     font-style: italic;
 }
 
-code, pre {
+code,
+pre {
     font-family: 'Courier New', monospace;
 }
+
 /*------------ELEMENT SELECTORS-------------*/
 a {
     color: #167D72;
     text-decoration: none;
-}
-
-/* ---------- CONTACT SECTION STYLING ---------- */
-
-#contact {
-    background-color: #e8eef6;
 }
 
 /* ---------- COMPONENT SELECTORS (CLASSES) ---------- */
@@ -87,43 +86,49 @@ a {
     letter-spacing: 1px;
 }
 
+/*----BUTTONS-----*/
+
 .btn {
+    background-image: linear-gradient(135deg, #167D72, #0b2d55);
     background-color: #167D72;
     color: white;
     font-family: inherit;
     font-size: 1rem;
     border: none;
     cursor: pointer;
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem 0.25rem 0 0;
 }
 
 .btn-secondary {
     background-color: #5a6b7d;
+    background-image: linear-gradient(135deg, #5a6b7d, #34495e);
 }
 
 /*------LINKS INSIDE NAVIGATION-------*/
 nav a {
- font-weight: 600;
- text-transform: uppercase;
- font-size: 0.9rem;
- display: inline-block;
- padding: 0.5rem 1rem;
- margin: 0.25rem;
- border: 2px solid #1f5fa8;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #1f5fa8;
 }
 
 /*------Paragraphs directly inside cards--------*/
-.card > p {
- color: #5a6b7d;
+.card>p {
+    color: #5a6b7d;
 }
 
 /*--------Oaragraph immediatly following a heading-------*/
-h2 + p {
- font-size: 1.1rem;
+h2+p {
+    font-size: 1.1rem;
 }
 
 /*----------Labels followimg the legend ina fieldset---------*/
-legend ~ label {
- font-weight: 600;
+legend~label {
+    font-weight: 600;
 }
 
 /* ---------- FORM AND PROGRESS STYLING ---------- */
@@ -134,7 +139,7 @@ input[type="range"] {
 }
 
 
-/*-----Part A:Attribute Selectors-------*/
+/*-----Attribute Selectors-------*/
 
 /*Style form inputs according to their style*/
 input[type="text"],
@@ -143,94 +148,164 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
- padding: 0.4rem;
- border: 2px solid #1f5fa8;
- font-family: inherit;
- font-size: 1rem;
+    padding: 0.4rem;
+    border: 2px solid #1f5fa8;
+    font-family: inherit;
+    font-size: 1rem;
 }
 
 /*Style abbrevations that have a tooltip*/
 abbr[title] {
- cursor: help;
- text-decoration: underline dotted;
+    cursor: help;
+    text-decoration: underline dotted;
 }
+
 /*Make every button uppercase*/
 [class*="btn"] {
- text-transform: uppercase;
- letter-spacing: 1px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
-/* ---------- part b:pseudo-elements ---------- */
+/* ---------- pseudo-elements ---------- */
 /*External links:Github,linkedIn,YouTube,W3C*/
 a[href^="https"]::after {
- content: "\2197 "; /* leaves this site */
+    content: "\2197 "; /* leaves this site */
 }
+
 a[href^="mailto"]::before {
-   content: "\2709 "; 
+    content: "\2709 ";
 }
+
 a[href^="tel"]::before {
- content: "\260E ";
+    content: "\260E ";
 
 }
+
 a[download]::before {
- content: "\2193 ";
+    content: "\2193 ";
 }
+
 /*Decorate section headings*/
 h2::before {
- content: "// ";
- color: hsl(37, 91%, 55%); /* accent orange */
+    content: "// ";
+    color: hsl(37, 91%, 55%);/* accent orange */
 }
+
 /*Make the line after each h2 bold*/
-h2 + p::first-line {
- font-weight: 600;
+h2+p::first-line {
+    font-weight: 600;
 }
-/*-------partc:Pseudo-classes------*/
+
+/*-------Pseudo-classes------*/
 
 /* ---------- Link states ---------- */
-a:link { color: #1f5fa8; } /* not visited yet */
-a:visited { color: #6a3fa0; } /* already visited */
-a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }/*when the mouse moves over a link*/
-a:active { color: #b03a2e; } /* while the mouse button is down */
+a:link {
+    color: #1f5fa8;
+}
+
+/* not visited yet */
+a:visited {
+    color: #6a3fa0;
+}
+
+/* already visited */
+a:hover {
+    color: hsl(37, 91%, 45%);
+    text-decoration: underline;
+}
+
+/*when the mouse moves over a link*/
+a:active {
+    color: #b03a2e;
+}
+
+/* while the mouse button is down */
 
 /*------Button hover------*/
 /*Main buttons*/
 .btn:hover {
- background-color: #174a84; /* darker blue */
+    background-image: linear-gradient(135deg, #174a84, #071d38);
+    /* darker blue */
 }
+
 /*Secondary buttons*/
 .btn-secondary:hover {
- background-color: #445566;
+    background-image: linear-gradient(135deg, #445566, #263541);
 }
 
 /*------Position selectors------*/
 /* first step of every ordered list */
 ol li:first-child {
- font-weight: 600;
+    font-weight: 600;
 }
+
 /* striped table rows */
 tbody tr:nth-child(even) {
- background-color: #eef2f7;
+    background-color: #eef2f7;
 }
 
 .card:hover {
     background-color: #e8f6f3;
 }
+
 /* ---------- Layout ---------- */
 main {
- max-width: 900px;
- margin: 0 auto;
- padding: 0 1rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
 }
+
+/* ---------- Header ---------- */
 header {
- text-align: center;
- padding: 2rem 1rem;
+    text-align: center;
+    padding: 2rem 1rem;
+    background-image: url("../images/pattern.png"),
+    linear-gradient(135deg, #1f5fa8, #0b2d55);
+    color: white;
+
 }
+
+
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/*Hire me button*/
+header .btn {
+    background-color: hsl(37, 91%, 55%);
+    background-color: none;
+    color: #22313f;
+}
+
+header .btn:hover {
+    background-color: #d98b13;
+    background-image: none;
+}
+
+/*----footer----*/
 footer {
- text-align: center;
- padding: 1.5rem 1rem;
- margin-top: 3rem;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+    background-color: #22313f;
+    color: rgba(255, 255, 255, 0.8);
 }
-/*center header and logo image*/
+
+/*center logo and profile image*/
 #logo,
 header img {
     display: block;
@@ -238,71 +313,107 @@ header img {
 }
 
 header img {
- border: 4px solid white;
- border-radius: 50%; 
+    border: 4px solid white;
+    border-radius: 50%;
 }
-/*line up skill-level labels*/
+
+/*--------skill-level labels--------*/
 label[for^="lvl"] {
- display: inline-block;
- width: 7rem;
+    display: inline-block;
+    width: 7rem;
 }
+
 /*-------Section and Aside-------*/
 section,
 aside {
- margin: 2rem 0;
- padding: 1.5rem;
+    margin: 2rem 0;
+    padding: 1.5rem;
 }
+
 aside {
- border-left: 6px solid hsl(37, 91%, 55%);
+    border-left: 6px solid hsl(37, 91%, 55%);
+    background-image: radial-gradient(
+        circle at top left,
+        #fff3dc,
+        white 70%);
+
 }
+
 /*-----project cards-----*/
 .card {
- padding: 1rem 1.5rem;
- margin: 1rem 0;
- border: 1px solid #d5dde8;
- border-left: 4px solid #167D72;
- background-color: white;
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid #d5dde8;
+    border-left: 4px solid #167D72;
+    background-color: white;
 }
+
 /*-----images and videos------*/
 .card img,
 video {
- display: block;
- max-width: 100%; 
- height: auto; 
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
+
 iframe {
- display: block;
- max-width: 100%; 
+    display: block;
+    max-width: 100%;
 }
-/*-----buttons-----*/
-.btn {
- padding: 0.6rem 1.2rem;
- margin: 0.5rem 0.25rem 0 0;
-}
+
 /*------forms-----*/
 fieldset {
- margin: 0 0 1rem;
- padding: 1rem;
- border: 2px solid #d5dde8;
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 2px solid #d5dde8;
 }
 
 /* ---------- Tables ---------- */
 table {
- border-collapse: collapse; /* one line between cells, like cellspacing="0" */
- margin: 1rem 0;
- background-color: white;
+    border-collapse: collapse;/* one line between cells, like cellspacing="0" */
+    margin: 1rem 0;
+    background-color: white;
 }
 
 th,
 td {
- border: 1px solid #c5d0de; /* like border="1" */
- padding: 0.5rem 0.75rem; /* like cellpadding */
+    border: 1px solid #c5d0de;/* like border="1" */
+    padding: 0.5rem 0.75rem;/* like cellpadding */
 }
+
 caption {
- font-weight: 600;
- padding: 0.5rem;
+    font-weight: 600;
+    padding: 0.5rem;
 }
+
 /* ---------- Lists ---------- */
 ul ul {
- list-style-type: square; /* like type="square" */
+    list-style-type: square;/* type="square" */
+}
+
+/* ---------- CONTACT SECTION STYLING ---------- */
+
+#contact {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.88),
+        rgba(255, 255, 255, 0.88)),
+        url("../images/contact-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+}
+
+
+/*--------dialog backdrop--------*/
+dialog::backdrop {
+    background-color: rgba(11, 45, 85, 0.6);/* blue-tinted dimming */
+}
+
+/*-------Image Opacity------*/
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
 }
