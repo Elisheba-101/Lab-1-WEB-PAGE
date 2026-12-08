@@ -9,9 +9,7 @@
     <meta name="keywords" content="Abigiya Tegene, portfolio, software engineering, web developer, HTML">
     <meta name="author" content="Abigiya Tegene">
     <title>Portfolio | Abigiya Tegene</title>
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
-    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
@@ -31,35 +29,40 @@
         <dialog id="hireDialog">
             <h2>Available for internships</h2>
             <p>I am available for internships and freelance web projects from june 2027.</p>
-            <p><a href="#contact">Send me a message</a> or 
+            <p><a href="#contact">Send me a message</a> or
                 <a href="files/cv.pdf" download>download my
-                <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
+                    <abbr title="Curriculum Vitae">CV</abbr></a>.
+            </p>
             <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
         </dialog>
 
         <nav>
-            <a href="#about">About</a> 
-            <a href="#skills">Skills</a> 
-            <a href="#projects">Projects</a> 
-            <a href="#education">Education</a> 
-            <a href="#contact">Contact</a> 
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
             <a href="projects.html">All Projects</a>
         </nav>
     </header>
     <main>
         <section id="about">
             <h2>About me</h2>
-            <p>I am a 3<sup>rd</sup> year <strong>Software Engineering</strong> student at Addis Ababa Science and Technology university. I <em>really</em> enjoy building
+            <p>I am a 3<sup>rd</sup> year <strong>Software Engineering</strong> student at Addis Ababa Science and
+                Technology university. I <em>really</em> enjoy building
                 websites, and my current goal is to <mark>become a full-stack web developer</mark>.</p>
-            <p>Languages I have used: <b>pyhton</b>, <b>c++</b> and <i>a little</i> JavaScript. I am now learning <abbr title="Hyper Text Markup Language">HTML</abbr></p>
+            <p>Languages I have used: <b>pyhton</b>, <b>c++</b> and <i>a little</i> JavaScript. I am now learning <abbr
+                    title="Hyper Text Markup Language">HTML</abbr></p>
             <p>Fun fact: I drink 2 liters of H<sub>2</sub>O while coding every day.</p>
-            <P>My favourite is &lt;main&gt;, because it tells the browser where the important content is &amp; helps screen readers.</P>
-            
-            <h3>Hear my introduction</h3>
+            <P>My favourite is &lt;main&gt;, because it tells the browser where the important content is &amp; helps
+                screen readers.</P>
+
+             <h3>Hear my introduction</h3>
             <audio controls>
                 <source src="media/intro.mp3" type="audio/mpeg">
                 Your browser does not support this audio element.
             </audio>
+           
         </section>
 
         <aside>
@@ -71,10 +74,8 @@
             <p>Book I am reading: <cite>Clean Code</cite> by Robert C. Martin</p>
 
             <h3>A talk I recommend</h3>
-            <iframe src="https://www.youtube.com/embed/shN0HNnvaoM"
-                width="560" height="315"
-                title="YouTube video: How I'd Learn Front End Web Development (If I Could Start Over)"
-                allowfullscreen>
+            <iframe src="https://www.youtube.com/embed/shN0HNnvaoM" width="560" height="315"
+                title="YouTube video: How I'd Learn Front End Web Development (If I Could Start Over)" allowfullscreen>
             </iframe>
         </aside>
 
@@ -167,21 +168,31 @@
             </article>
             <article class="card">
                 <h3>My First Program</h3>
-                <p>The first thing I wrote in pyhton was <code>print("Hello, World!")</code>. Later I wrote this loop:
+                <p>
+                    The first thing I wrote in pyhton was
+                    <code>print("Hello, World!")</code>. Later I wrote this loop:
                 </p>
-                <pre><code>
-        for i in range(3):
-        print("Hello", i)
-    </code></pre>
 
-                <p>The first thing I wrote in C++ was <code>std::cout &lt;&lt; "Hello World";</code>. Later I wrote this
-                    loop:</p>
-                <pre><code>
-        #include &lt;iostream&gt;
-        for(int i=0;i &lt; 3; i++){
-            std::cout &lt;&lt; "Hello " &lt;&lt; i &lt;&lt; std::endl;
+                <pre><code>for i in range(3):
+                    print("Hello", i)
+                    #this loop prints a greeting three times, once for each value of i, during each iteration.
+                </code></pre>
+
+                <p>
+                    The first thing I wrote in C++ was
+                    <code>std::cout &lt;&lt; "Hello World";</code>. Later I wrote this
+                    loop:
+                </p>
+
+                <pre><code>#include &lt;iostream&gt;
+                    int main(){
+                        for(int i=0;i &lt; 3; i++){
+                            std::cout &lt;&lt; "Hello " &lt;&lt; i &lt;&lt; std::endl;
+                    }
+                    return 0;
         }
-    </code></pre>
+        </code></pre>
+
             </article>
             <p><a href="projects.html">See all my projects &rarr;</a></p>
         </section>
@@ -189,14 +200,16 @@
         <section id="education">
             <h2>Education</h2>
             <h3>BSc in Software Engineering</h3>
-            <p>Addis Ababa Science and Technology University <abbr title="Addis Ababa Science and Technology University"> (AASTU)</abbr>, 
-                <time datetime="2024-09">September 2024</time> - present</p>
+            <p>Addis Ababa Science and Technology University <abbr
+                    title="Addis Ababa Science and Technology University"> (AASTU)</abbr>,
+                <time datetime="2024-09">September 2024</time> - present
+            </p>
             <p>
                 <label for="degree">Degree Progress:</label>
                 <progress id="degree" value="40" max="100">40%</progress>40%
             </p>
 
-            
+
             <table>
                 <caption>Academic Record - BSc in Software Engineering</caption>
                 <thead>
@@ -275,10 +288,9 @@
 
             <h3>Where I study</h3>
             <iframe src="https://www.google.com/maps?q=Addis+Ababa+Science+and+Technology+University&output=embed"
-                  width="600" height="300"
-                  title="Map of my university campus">
+                width="600" height="300" title="Map of my university campus">
             </iframe>
-       
+
             <h3>Send me a message</h3>
             <form action="thank-you.html" method="post" enctype="multipart/form-data">
                 <fieldset>
@@ -294,7 +306,8 @@
                 <fieldset>
                     <legend>Project Details</legend>
                     <label for="phone">Phone (optional):</label>
-                    <input type="text" id="phone" name="phone" pattern="0[79][0-9]{8}" title="10 digits starting with 09 or 07">
+                    <input type="text" id="phone" name="phone" pattern="0[79][0-9]{8}"
+                        title="10 digits starting with 09 or 07">
                     <br><br>
                     <p>Preferred contact method:</p>
                     <input type="radio" id="by-email" name="contact-method" value="email" checked>
@@ -306,7 +319,7 @@
                     <input type="date" id="meeting" name="meeting" min="2026-11-01">
                     <br><br>
                     <label for="weeks">Project length (weeks):</label>
-                    <input type="number" id="weeks" name="weeks" min="1" max="52" step="1"> 
+                    <input type="number" id="weeks" name="weeks" min="1" max="52" step="1">
                     <br><br>
                     <label for="budget">Your budget (ETB):</label>
                     <input type="number" id="budget" name="budget" min="1000" step="500">
@@ -317,16 +330,16 @@
                     <label for="colour">Preferred website colour:</label>
                     <input type="color" id="colour" name="colour" value="#167D72">
                     <br><br>
-                    <label for="rating">How  much do you like my portfolio? (1-10)</label>
+                    <label for="rating">How much do you like my portfolio? (1-10)</label>
                     <input type="range" id="rating" name="rating" min="1" max="10" value="7">
                     <br><br>
-                    
+
                 </fieldset>
 
                 <fieldset>
                     <legend>Your Message</legend>
-                     <label for="reason">Reason for contacting me:</label>
-                     <select  id="reason" name="reason" required>
+                    <label for="reason">Reason for contacting me:</label>
+                    <select id="reason" name="reason" required>
                         <optgroup label="Work">
                             <option value="internship">Internship offer</option>
                             <option value="freelance">Freelance Project</option>
@@ -337,23 +350,23 @@
                             <option value="tutoring">Tutoring</option>
                         </optgroup>
                         <option value="other">Other</option>
-                     </select>
-                     <br><br>
+                    </select>
+                    <br><br>
 
-                     <label for="message">Message:</label><br>
-                     <textarea id="message" name="message" rows="6" cols="40" required></textarea>
-                     <br><br>
-                     <input type="checkbox" id="copy" name="copy" value="yes">
-                     <label for="copy">Send me a copy of this message</label>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+                    <br><br>
+                    <input type="checkbox" id="copy" name="copy" value="yes">
+                    <label for="copy">Send me a copy of this message</label>
                 </fieldset>
 
                 <button type="submit" class="btn">Send Message</button>
                 <button type="reset" class="btn btn-secondary">Clear</button>
             </form>
-            </section>
-        
+        </section>
+
     </main>
-    
+
     <footer>
         <p>&copy; 2026 Abigiya Tegene. All rights reserved.</p>
         <p>Last updated: <time datetime="2026-11-04">4 November 2026</time></p>
@@ -365,7 +378,7 @@
 
         ctx.fillStyle = "#bb4488";
         ctx.fillRect(0, 0, 120, 120);
-        
+
         //white circle
         ctx.beginPath();
         ctx.arc(60, 60, 45, 0, 2 * Math.PI);
@@ -377,7 +390,7 @@
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         ctx.fillText("AT", 60, 62);
-        
+
         //bar chart
         const chart = document.getElementById('skillChart');
         const chartCtx = chart.getContext('2d');
