@@ -121,17 +121,19 @@ nav a {
     color: #5a6b7d;
 }
 
-/*--------Oaragraph immediatly following a heading-------*/
+/*--------paragraph immediatly following a heading-------*/
 h2+p {
     font-size: 1.1rem;
 }
 
 /*----------Labels followimg the legend ina fieldset---------*/
+/* Makes labels that follow a fieldset legend bold. */
 legend~label {
     font-weight: 600;
 }
 
 /* ---------- FORM AND PROGRESS STYLING ---------- */
+/* Uses the teal accent color for progress bars, radio buttons, and range sliders. */
 progress,
 input[type="radio"],
 input[type="range"] {
@@ -155,6 +157,7 @@ textarea {
 }
 
 /*Style abbrevations that have a tooltip*/
+/* Shows a help cursor and dotted underline for abbreviations that have tooltip text. */
 abbr[title] {
     cursor: help;
     text-decoration: underline dotted;
@@ -199,6 +202,7 @@ h2+p::first-line {
 /*-------Pseudo-classes------*/
 
 /* ---------- Link states ---------- */
+/* Sets the color of links that have not been visited. */
 a:link {
     color: #1f5fa8;
 }
@@ -214,7 +218,7 @@ a:hover {
     text-decoration: underline;
 }
 
-/*when the mouse moves over a link*/
+/* Changes link color while the link is being clicked. */
 a:active {
     color: #b03a2e;
 }
@@ -274,13 +278,13 @@ header .tagline {
     color: rgba(255, 255, 255, 0.85);
 }
 
-header nav a:link,
-header nav a:visited {
+nav a:link,
+nav a:visited {
     color: white;
     border-color: rgba(255, 255, 255, 0.6);
 }
 
-header nav a:hover {
+nav a:hover {
     background-color: rgba(255, 255, 255, 0.15);
 }
 
@@ -346,6 +350,7 @@ aside {
     border: 1px solid #d5dde8;
     border-left: 4px solid #167D72;
     background-color: white;
+    position: relative;
 }
 
 /*-----images and videos------*/
@@ -422,20 +427,101 @@ dialog::backdrop {
   ============================*/
 
 /*----------Lab 21: Float and overflow---------*/
+/* Floats project screenshots to the left and adds space around them so text can flow beside them. */
+.screenshot{
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0; 
+}
+}
+
+/*------forms-----*/
+/* Adds spacing and a border around grouped form controls. */
+fieldset {
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 2px solid #d5dde8;
+}
+
+/* ---------- Tables ---------- */
+/* Combines neighboring table borders and styles the table background and spacing. */
+table {
+    border-collapse: collapse;/* one line between cells, like cellspacing="0" */
+    margin: 1rem 0;
+    background-color: white;
+}
+
+/* Adds borders and inner spacing to table header and data cells. */
+th,
+td {
+    border: 1px solid #c5d0de;/* like border="1" */
+    padding: 0.5rem 0.75rem;/* like cellpadding */
+}
+
+/* Makes table captions bold and gives them padding. */
+caption {
+    font-weight: 600;
+    padding: 0.5rem;
+}
+
+/* ---------- Lists ---------- */
+/* Uses square bullets for unordered lists nested inside another unordered list. */
+ul ul {
+    list-style-type: square;/* type="square" */
+}
+
+/* ---------- CONTACT SECTION STYLING ---------- */
+
+/* Adds a pale overlay on top of the contact background image and controls how the image fills and stays positioned. */
+#contact {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.88),
+        rgba(255, 255, 255, 0.88)),
+        url("../images/contact-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+}
+
+
+/*--------dialog backdrop--------*/
+/* Darkens the page behind an open dialog with a blue-tinted overlay. */
+dialog::backdrop {
+    background-color: rgba(11, 45, 85, 0.6);/* blue-tinted dimming */
+}
+
+/*-------Image Opacity------*/
+/* Makes project card images slightly transparent by default. */
+.card img {
+    opacity: 0.85;
+}
+
+/* Restores full image opacity when the pointer is over the card. */
+.card:hover img {
+    opacity: 1;
+}
+/*============================
+  Chapter 3 Part II
+  ============================*/
+
+/*----------Lab 21: Float and overflow---------*/
+/* Floats project screenshots to the left and adds space around them so text can flow beside them. */
 .screenshot{
     float: left;
     width: 45%;
     margin: 0 1.5rem 1rem 0; 
 }
 
+/* Clears the float so card headings and details begin below floated screenshots. */
 .card h3,
 .card details {
     clear: both;
 }
+/* Makes each card contain its floated content, so the card expands around its floated image. */
 .card {
     overflow: auto;
 }
-
+/* Styles code examples and makes long or tall code areas scroll when necessary. */
 pre{
     background-color: #22313f;
     color: #e4e9f0;
@@ -443,4 +529,98 @@ pre{
     max-height: 180px;
     overflow: auto;
 }
+
+/* ---------- Lab 22: Position, z-index, centring ---------- */
+/* Makes a nav element that is a direct child of body stick to the top while scrolling and appear above lower layers. */
+body > nav {
+    position: sticky;
+    top: 0;
+    background-color: #0b2d55;
+    text-align: center;
+    padding: 0.5rem;
+    z-index: 100;
+}
+/* Keeps the Back to Top link fixed near the bottom-right corner of the viewport. */
+a.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    z-index: 100;
+}
+/* Positions the New badge in the top-right corner of its relatively positioned project card. */
+.badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
+}
+/* Creates a positioning area and gives the thank-you page enough height for centering its message box. */
+.thanks-page {
+    position: relative;
+    min-height: 75vh;
+}
+/* Places the thank-you box at the center of its containing page area and styles its white panel. */
+.thanks-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 420px;
+    padding: 2rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+    text-align: center;
+}
+/* Reduces the thank-you heading size so it fits more comfortably inside the box. */
+.thanks-box h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+/* ---------- Thank You Page: Back to Home Button ---------- */
+/* Styles the Back to Home link as a navy button and prepares it for hover and focus effects. */
+.thanks-box a {
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+    margin-top: 1rem;
+    padding: 0.7rem 1.5rem;
+
+    background-color: #17324D;
+    color: white;
+    text-decoration: none;
+
+    font-weight: 600;
+    border-radius: 6px;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+
+/* Changes the button to a darker blue-black and lifts it slightly when hovered. */
+.thanks-box a:hover {
+    background-color: #24313D;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* ---------- Navigation Hover Effect ---------- */
+/* Moves a navigation link up by 3px on hover without changing the space it originally occupies. */
+nav a:hover {
+    position: relative;
+    top: -3px;
+}
+
+
+
 
