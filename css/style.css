@@ -16,6 +16,7 @@ portfolio style sheet- Abigiya Tegene
     --glow: #fff3dc;
     --space: 1rem;
     --radius: 0.5rem;
+    --row-alt: #eef2f7;
 }
 /* ---------- Reset ---------- */
 * {
@@ -259,7 +260,7 @@ ol li:first-child {
 
 /* striped table rows */
 tbody tr:nth-child(even) {
-    background-color: #eef2f7;
+    background-color: var(--row-alt);
 }
 
 .card:hover {
@@ -763,4 +764,114 @@ dd {
 .contact-links p,
 .thanks-box {
     border-radius: var(--radius);
+}
+
+/*---------- Lab 26: Responsive Design ----------*/
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+fieldset {
+    min-width: 0;
+}
+
+select,
+textarea {
+    max-width: 100%;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+/* ---------- Tablet Layout ---------- */
+
+@media (max-width: 900px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ---------- Phone Layout ---------- */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-text h1,
+    .hero-text .tagline {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .project-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .screenshot {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
+
+    section,
+    aside {
+        padding: 1rem;
+    }
+
+    nav a {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}
+
+/* ---------- Automatic Dark Mode ---------- */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #6ea8ff;
+        --text: #e4e9f0;
+        --muted: #a9b6c6;
+        --bg: #0f1722;
+        --surface: #1b2635;
+        --border: #2c3a4d;
+        --overlay: rgba(15, 23, 34, 0.9);
+        --glow: #3a2e17;
+        --row-alt: #263548;
+    }
+
+    mark {
+        color: var(--text);
+    }
+
+    h1,
+    h2,
+    h3 {
+        color: var(--text);
+    }
+
+    header h1 {
+        color: white;
+    }
+}
+
+/* ---------- Touchscreen Support ---------- */
+
+@media (pointer: coarse) {
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
 }
