@@ -172,7 +172,8 @@ abbr[title] {
 /* ---------- pseudo-elements ---------- */
 /*External links:Github,linkedIn,YouTube,W3C*/
 a[href^="https"]::after {
-    content: "\2197 "; /* leaves this site */
+    content: "\2197 ";
+    /* leaves this site */
 }
 
 a[href^="mailto"]::before {
@@ -191,7 +192,8 @@ a[download]::before {
 /*Decorate section headings*/
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);/* accent orange */
+    color: hsl(37, 91%, 55%);
+    /* accent orange */
 }
 
 /*Make the line after each h2 bold*/
@@ -264,7 +266,7 @@ header {
     text-align: center;
     padding: 2rem 1rem;
     background-image: url("../images/pattern.png"),
-    linear-gradient(135deg, #1f5fa8, #0b2d55);
+        linear-gradient(135deg, #1f5fa8, #0b2d55);
     color: white;
 
 }
@@ -336,10 +338,9 @@ aside {
 
 aside {
     border-left: 6px solid hsl(37, 91%, 55%);
-    background-image: radial-gradient(
-        circle at top left,
-        #fff3dc,
-        white 70%);
+    background-image: radial-gradient(circle at top left,
+            #fff3dc,
+            white 70%);
 
 }
 
@@ -375,15 +376,18 @@ fieldset {
 
 /* ---------- Tables ---------- */
 table {
-    border-collapse: collapse;/* one line between cells, like cellspacing="0" */
+    border-collapse: collapse;
+    /* one line between cells, like cellspacing="0" */
     margin: 1rem 0;
     background-color: white;
 }
 
 th,
 td {
-    border: 1px solid #c5d0de;/* like border="1" */
-    padding: 0.5rem 0.75rem;/* like cellpadding */
+    border: 1px solid #c5d0de;
+    /* like border="1" */
+    padding: 0.5rem 0.75rem;
+    /* like cellpadding */
 }
 
 caption {
@@ -393,25 +397,26 @@ caption {
 
 /* ---------- Lists ---------- */
 ul ul {
-    list-style-type: square;/* type="square" */
+    list-style-type: square;
+    /* type="square" */
 }
 
 /* ---------- CONTACT SECTION STYLING ---------- */
 
 #contact {
-    background-image: linear-gradient(
-        rgba(255, 255, 255, 0.88),
-        rgba(255, 255, 255, 0.88)),
+    background-image: linear-gradient(rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.88)),
         url("../images/contact-bg.jpg");
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 
 /*--------dialog backdrop--------*/
 dialog::backdrop {
-    background-color: rgba(11, 45, 85, 0.6);/* blue-tinted dimming */
+    background-color: rgba(11, 45, 85, 0.6);
+    /* blue-tinted dimming */
 }
 
 /*-------Image Opacity------*/
@@ -422,16 +427,17 @@ dialog::backdrop {
 .card:hover img {
     opacity: 1;
 }
+
 /*============================
   Chapter 3 Part II
   ============================*/
 
 /*----------Lab 21: Float and overflow---------*/
 /* Floats project screenshots to the left and adds space around them so text can flow beside them. */
-.screenshot{
+.screenshot {
     float: left;
     width: 45%;
-    margin: 0 1.5rem 1rem 0; 
+    margin: 0 1.5rem 1rem 0;
 }
 
 
@@ -446,7 +452,8 @@ fieldset {
 /* ---------- Tables ---------- */
 /* Combines neighboring table borders and styles the table background and spacing. */
 table {
-    border-collapse: collapse;/* one line between cells, like cellspacing="0" */
+    border-collapse: collapse;
+    /* one line between cells, like cellspacing="0" */
     margin: 1rem 0;
     background-color: white;
 }
@@ -454,8 +461,10 @@ table {
 /* Adds borders and inner spacing to table header and data cells. */
 th,
 td {
-    border: 1px solid #c5d0de;/* like border="1" */
-    padding: 0.5rem 0.75rem;/* like cellpadding */
+    border: 1px solid #c5d0de;
+    /* like border="1" */
+    padding: 0.5rem 0.75rem;
+    /* like cellpadding */
 }
 
 /* Makes table captions bold and gives them padding. */
@@ -467,27 +476,28 @@ caption {
 /* ---------- Lists ---------- */
 /* Uses square bullets for unordered lists nested inside another unordered list. */
 ul ul {
-    list-style-type: square;/* type="square" */
+    list-style-type: square;
+    /* type="square" */
 }
 
 /* ---------- CONTACT SECTION STYLING ---------- */
 
 /* Adds a pale overlay on top of the contact background image and controls how the image fills and stays positioned. */
 #contact {
-    background-image: linear-gradient(
-        rgba(255, 255, 255, 0.88),
-        rgba(255, 255, 255, 0.88)),
+    background-image: linear-gradient(rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.88)),
         url("../images/contact-bg.jpg");
-        background-size: cover;
-        background-position: center;
-        background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 
 /*--------dialog backdrop--------*/
 /* Darkens the page behind an open dialog with a blue-tinted overlay. */
 dialog::backdrop {
-    background-color: rgba(11, 45, 85, 0.6);/* blue-tinted dimming */
+    background-color: rgba(11, 45, 85, 0.6);
+    /* blue-tinted dimming */
 }
 
 /*-------Image Opacity------*/
@@ -500,16 +510,17 @@ dialog::backdrop {
 .card:hover img {
     opacity: 1;
 }
+
 /*============================
   Chapter 3 Part II
   ============================*/
 
 /*----------Lab 21: Float and overflow---------*/
 /* Floats project screenshots to the left and adds space around them so text can flow beside them. */
-.screenshot{
+.screenshot {
     float: left;
     width: 45%;
-    margin: 0 1.5rem 1rem 0; 
+    margin: 0 1.5rem 1rem 0;
 }
 
 /* Clears the float so card headings and details begin below floated screenshots. */
@@ -517,12 +528,14 @@ dialog::backdrop {
 .card details {
     clear: both;
 }
+
 /* Makes each card contain its floated content, so the card expands around its floated image. */
 .card {
     overflow: auto;
 }
+
 /* Styles code examples and makes long or tall code areas scroll when necessary. */
-pre{
+pre {
     background-color: #22313f;
     color: #e4e9f0;
     padding: 1rem;
@@ -532,7 +545,7 @@ pre{
 
 /* ---------- Lab 22: Position, z-index, centring ---------- */
 /* Makes a nav element that is a direct child of body stick to the top while scrolling and appear above lower layers. */
-body > nav {
+body>nav {
     position: sticky;
     top: 0;
     background-color: #0b2d55;
@@ -543,6 +556,7 @@ body > nav {
     flex-flow: row wrap;
     justify-content: center;
 }
+
 /* Keeps the Back to Top link fixed near the bottom-right corner of the viewport. */
 a.back-to-top {
     position: fixed;
@@ -554,6 +568,7 @@ a.back-to-top {
     font-weight: 600;
     z-index: 100;
 }
+
 /* Positions the New badge in the top-right corner of its relatively positioned project card. */
 .badge {
     position: absolute;
@@ -565,11 +580,13 @@ a.back-to-top {
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
 }
+
 /* Creates a positioning area and gives the thank-you page enough height for centering its message box. */
 .thanks-page {
     position: relative;
     min-height: 75vh;
 }
+
 /* Places the thank-you box at the center of its containing page area and styles its white panel. */
 .thanks-box {
     position: absolute;
@@ -583,11 +600,13 @@ a.back-to-top {
     border: 1px solid #d5dde8;
     text-align: center;
 }
+
 /* Reduces the thank-you heading size so it fits more comfortably inside the box. */
 .thanks-box h1 {
     font-size: 3rem;
     line-height: 1.2;
 }
+
 /* ---------- Thank You Page: Back to Home Button ---------- */
 /* Styles the Back to Home link as a navy button and prepares it for hover and focus effects. */
 .thanks-box a {
@@ -605,7 +624,7 @@ a.back-to-top {
     border-radius: 6px;
 
     transition: background-color 0.3s ease,
-                transform 0.3s ease;
+        transform 0.3s ease;
 }
 
 
@@ -694,8 +713,35 @@ footer p {
     gap: 1rem;
 }
 
+/* ---------- Lab 24: Grid ---------- */
+/* Arranges project cards in three equal columns */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
 
+/* Removes old card margins because Grid gap handles spacing */
+.project-grid .card {
+    margin: 0;
+}
 
+/* Arranges Skills content in two equal columns */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
+}
 
+/* Arranges tool names and descriptions in two columns */
+dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 1rem;
+}
 
-
+/* Removes default description-list indentation */
+dd {
+    margin-left: 0;
+}
