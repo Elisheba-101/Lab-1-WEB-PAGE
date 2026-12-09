@@ -1,12 +1,22 @@
 /*=====================================
 portfolio style sheet- Abigiya Tegene
 ======================================= */
-/* ---------- Colour Palette ---------- 
-   Primary #17324D(Navy)
-   Dark    #24313D(Text)
-   Accent  #167D72(Teal)
-   Light   #F7F9FC(Background)
-*/
+/* ---------- Lab 25: CSS Variables ---------- */
+
+:root {
+    --primary: #1f5fa8;
+    --primary-dark: #0b2d55;
+    --accent: hsl(37, 91%, 55%);
+    --text: #22313f;
+    --muted: #5a6b7d;
+    --bg: #f4f6f9;
+    --surface: white;
+    --border: #d5dde8;
+    --overlay: rgba(255, 255, 255, 0.88);
+    --glow: #fff3dc;
+    --space: 1rem;
+    --radius: 0.5rem;
+}
 /* ---------- Reset ---------- */
 * {
     box-sizing: border-box;
@@ -19,8 +29,8 @@ html {
 
 body {
     margin: 0;
-    background-color: #F7F9FC;
-    color: #24313D;
+    background-color: var(--bg);
+    color: var(--text);
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
@@ -82,14 +92,14 @@ a {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #5a6b7d;
+    color: var(--muted);
     letter-spacing: 1px;
 }
 
 /*----BUTTONS-----*/
 
 .btn {
-    background-image: linear-gradient(135deg, #167D72, #0b2d55);
+    background-image: linear-gradient(135deg, #167D72, var(--primary-dark));
     background-color: #167D72;
     color: white;
     font-family: inherit;
@@ -113,12 +123,12 @@ nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
 }
 
 /*------Paragraphs directly inside cards--------*/
 .card>p {
-    color: #5a6b7d;
+    color: var(--muted);
 }
 
 /*--------paragraph immediatly following a heading-------*/
@@ -151,9 +161,11 @@ input[type="date"],
 select,
 textarea {
     padding: 0.4rem;
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
+    background-color: var(--surface);
+    color: var(--text);
 }
 
 /*Style abbrevations that have a tooltip*/
@@ -192,7 +204,7 @@ a[download]::before {
 /*Decorate section headings*/
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);
+    color: var(--accent);
     /* accent orange */
 }
 
@@ -206,7 +218,7 @@ h2+p::first-line {
 /* ---------- Link states ---------- */
 /* Sets the color of links that have not been visited. */
 a:link {
-    color: #1f5fa8;
+    color: var(--primary);
 }
 
 /* not visited yet */
@@ -258,7 +270,7 @@ tbody tr:nth-child(even) {
 main {
     max-width: 900px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 0 var(--space);
 }
 
 /* ---------- Header ---------- */
@@ -266,9 +278,8 @@ header {
     text-align: center;
     padding: 2rem 1rem;
     background-image: url("../images/pattern.png"),
-        linear-gradient(135deg, #1f5fa8, #0b2d55);
+        linear-gradient(135deg, var(--primary), var(--primary-dark));
     color: white;
-
 }
 
 
@@ -280,6 +291,7 @@ header .tagline {
     color: rgba(255, 255, 255, 0.85);
 }
 
+/*Navigation*/
 nav a:link,
 nav a:visited {
     color: white;
@@ -292,7 +304,7 @@ nav a:hover {
 
 /*Hire me button*/
 header .btn {
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     background-image: none;
     color: #22313f;
 }
@@ -337,10 +349,10 @@ aside {
 }
 
 aside {
-    border-left: 6px solid hsl(37, 91%, 55%);
+    border-left: 6px solid var(--accent);
     background-image: radial-gradient(circle at top left,
-            #fff3dc,
-            white 70%);
+            var(--glow),
+            var(--surface) 70%);
 
 }
 
@@ -348,9 +360,9 @@ aside {
 .card {
     padding: 1rem 1.5rem;
     margin: 1rem 0;
-    border: 1px solid #d5dde8;
+    border: 1px solid var(--border);
     border-left: 4px solid #167D72;
-    background-color: white;
+    background-color: var(--surface);
     position: relative;
 }
 
@@ -371,7 +383,7 @@ iframe {
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #d5dde8;
+    border: 2px solid var(--border);
 }
 
 /* ---------- Tables ---------- */
@@ -379,12 +391,12 @@ table {
     border-collapse: collapse;
     /* one line between cells, like cellspacing="0" */
     margin: 1rem 0;
-    background-color: white;
+    background-color: var(--surface);
 }
 
 th,
 td {
-    border: 1px solid #c5d0de;
+    border: 1px solid var(--border);
     /* like border="1" */
     padding: 0.5rem 0.75rem;
     /* like cellpadding */
@@ -404,8 +416,8 @@ ul ul {
 /* ---------- CONTACT SECTION STYLING ---------- */
 
 #contact {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.88),
-            rgba(255, 255, 255, 0.88)),
+    background-image: linear-gradient(var(--overlay),
+            var(--overlay)),
         url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
@@ -446,7 +458,7 @@ dialog::backdrop {
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #d5dde8;
+    border: 2px solid var(--border);
 }
 
 /* ---------- Tables ---------- */
@@ -455,13 +467,13 @@ table {
     border-collapse: collapse;
     /* one line between cells, like cellspacing="0" */
     margin: 1rem 0;
-    background-color: white;
+    background-color: var(--surface);
 }
 
 /* Adds borders and inner spacing to table header and data cells. */
 th,
 td {
-    border: 1px solid #c5d0de;
+    border: 1px solid var(--border);
     /* like border="1" */
     padding: 0.5rem 0.75rem;
     /* like cellpadding */
@@ -484,8 +496,8 @@ ul ul {
 
 /* Adds a pale overlay on top of the contact background image and controls how the image fills and stays positioned. */
 #contact {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.88),
-            rgba(255, 255, 255, 0.88)),
+    background-image: linear-gradient(var(--overlay),
+            var(--overlay)),
         url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
@@ -548,7 +560,7 @@ pre {
 body>nav {
     position: sticky;
     top: 0;
-    background-color: #0b2d55;
+    background-color: var(--primary-dark);
     text-align: center;
     padding: 0.5rem;
     z-index: 100;
@@ -562,7 +574,7 @@ a.back-to-top {
     position: fixed;
     bottom: 1.5rem;
     right: 1.5rem;
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
     padding: 0.5rem 1rem;
     font-weight: 600;
@@ -574,7 +586,7 @@ a.back-to-top {
     position: absolute;
     top: 0.75rem;
     right: 0.75rem;
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
@@ -596,8 +608,8 @@ a.back-to-top {
     width: 90%;
     max-width: 420px;
     padding: 2rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
     text-align: center;
 }
 
@@ -700,8 +712,8 @@ footer p {
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
 }
 
 /* ----------  Skill Level Rows ---------- */
@@ -744,4 +756,11 @@ dl {
 /* Removes default description-list indentation */
 dd {
     margin-left: 0;
+}
+
+.card,
+.btn,
+.contact-links p,
+.thanks-box {
+    border-radius: var(--radius);
 }
