@@ -291,7 +291,7 @@ nav a:hover {
 /*Hire me button*/
 header .btn {
     background-color: hsl(37, 91%, 55%);
-    background-color: none;
+    background-image: none;
     color: #22313f;
 }
 
@@ -433,7 +433,7 @@ dialog::backdrop {
     width: 45%;
     margin: 0 1.5rem 1rem 0; 
 }
-}
+
 
 /*------forms-----*/
 /* Adds spacing and a border around grouped form controls. */
@@ -539,6 +539,9 @@ body > nav {
     text-align: center;
     padding: 0.5rem;
     z-index: 100;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
 }
 /* Keeps the Back to Top link fixed near the bottom-right corner of the viewport. */
 a.back-to-top {
@@ -620,6 +623,78 @@ nav a:hover {
     position: relative;
     top: -3px;
 }
+
+
+/* ---------- Lab 23: Flexbox ---------- */
+
+/* Arranges the logo, profile image and text side by side */
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Removes the old margins because Flexbox now handles spacing */
+#logo,
+header img {
+    margin: 0;
+}
+
+/* Aligns the text inside the hero section to the left */
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+    text-align: left;
+}
+
+/* Adds a little space below the name */
+.hero-text h1 {
+    margin: 0 0 0.5rem;
+}
+
+/* Arranges footer content in a row */
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Removes large paragraph margins inside the footer */
+footer p {
+    margin: 0.25rem 0;
+}
+
+/* ---------- Contact Links ---------- */
+
+/* Arranges contact paragraphs in rows */
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+/* Styles each contact paragraph like a small chip */
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+}
+
+/* ----------  Skill Level Rows ---------- */
+
+/* Arranges each skill label and meter horizontally */
+.skill-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+
 
 
 

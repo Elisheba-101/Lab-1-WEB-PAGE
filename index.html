@@ -17,14 +17,18 @@
 <body>
     <header id="top">
         <canvas id="logo" width="120" height="120">Abigiya Tegene logo</canvas>
-        <h1>Abigiya Tegene</h1>
         <img src="images/profile.jpg" alt="Portrait of Abigiya Tegene" title="Abigiya Tegene" width="200" height="200">
+        <div class="hero-text">
+            <h1>Abigiya Tegene</h1>
 
         <p class="tagline">
             Software Engineering student and aspiring web developer.
         </p>
 
-        <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+        <button type="button" class="btn" 
+        onclick="document.getElementById('hireDialog').showModal()">
+        Hire me
+        </button>
 
         <dialog id="hireDialog">
             <h2>Available for internships</h2>
@@ -33,8 +37,11 @@
                 <a href="files/cv.pdf" download>download my
                     <abbr title="Curriculum Vitae">CV</abbr></a>.
             </p>
-            <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+            <button type="button" onclick="document.getElementById('hireDialog').close()">
+                Close
+            </button>
         </dialog>
+        </div>
     </header>
 
     <nav>
@@ -108,19 +115,19 @@
             </ul>
 
             <h3>Skill Levels</h3>
-            <p>
+            <p class="skill-row">
                 <label for="lvl-html">HTML</label>
                 <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
             </p>
-            <p>
+            <p class="skill-row">
                 <label for="lvl-pyhton">python</label>
                 <meter id="lvl-pyhton" value="0.7" min="0" max="1">70%</meter>
             </p>
-            <p>
+            <p class="skill-row">
                 <label for="lvl-js">JavaScript</label>
                 <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
             </p>
-            <p>
+            <p class="skill-row">
                 <label for="lvl-cpp">c++</label>
                 <meter id="lvl-cpp" value="0.75" min="0" max="1">75%</meter>
             </p>
@@ -272,11 +279,13 @@
         <section id="contact">
             <h2>Contact</h2>
             <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+            <div class="contact-links">
             <p>Email: <a href="mailto:abtd.0809@gmail.com">abtd.0809@gmail.com</a></p>
             <p>Phone: <a href="tel:+251906433726">+251&nbsp;906&nbsp;433&nbsp;726</a></p>
             <p>Github: <a href="https://github.com/Elisheba-101">github.com/Elisheba-101</a></p>
             <p>LinkedIn: <a href="https://www.linkedin.com/in/abigiyategene">linkedin.com/in/abigiyategene</a> </p>
             <p><a href="files/cv.pdf" download>Download my cv (PDF)</a></p>
+            </div>
 
             <h3>Connect with me</h3>
             <img src="images/connect-banner.png" usemap="#connectmap" alt="Connect banner: Github, LinkedIn, Email"
